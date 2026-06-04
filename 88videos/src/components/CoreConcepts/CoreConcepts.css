@@ -1,0 +1,48 @@
+.core-concepts {
+  margin-bottom: 2rem;
+}
+
+.core-concepts h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+}
+
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.concept-card {
+  padding: 1.5rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+  transition: transform 200ms ease, background 200ms ease;
+}
+
+.concept-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.concept-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.concept-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.concept-card p {
+  margin: 0;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.8);
+}
